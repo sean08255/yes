@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Dancing+Script:wght@500;700&family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ── LOADING SCREEN ── -->
+  <div id="loading" class="screen loading-screen">
+    <div class="loader-box">
+      <div class="mail-icon">💌</div>
+      <div class="loading-title">Preparing something special</div>
+      <div class="dots"><span>•</span><span>•</span><span>•</span></div>
+    </div>
+  </div>
+
+  <!-- ── MAIN APP ── -->
+  <div id="app" class="hidden">
+
+    <!-- PIN / HEART LOCK SECTION -->
+    <section id="pinSection" class="screen hero-screen">
+      <div class="grass"></div>
+      <div class="hill"></div>
+      <div class="kite"></div>
+      <div class="balloon"></div>
+      <div class="people" aria-hidden="true">
+        <div class="blanket"></div>
+        <div class="person one"></div>
+        <div class="person two"></div>
+        <div class="person three"></div>
+      </div>
+
+      <div class="content">
+        <p class="tiny">A little surprise</p>
+        <h1 id="mainTitle">Happy Anniversary</h1>
+        <p id="subtitle" class="subtitle"></p>
+        <p id="statusNote" class="glass-note">Set the combination to unlock your letter.</p>
+
+        <div id="lock" class="heart-lock" aria-label="Heart combination lock">
+          <div class="lock-loop"></div>
+          <div class="heart-body"></div>
+          <div class="pin-wrap">
+            <div id="pinWheels" class="pin-wheels" role="group" aria-label="PIN digits"></div>
+            <button id="enterPin" class="btn" type="button">Unlock</button>
+            <div id="pinError" class="error" role="alert" aria-live="assertive"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENVELOPE SECTION -->
+    <section id="envelopeSection" class="screen hero-screen hidden">
+      <div class="grass"></div>
+      <div class="content">
+        <p class="tiny">Tap the envelope</p>
+        <h2>A letter, just for you</h2>
+        <div
+          id="envelope"
+          class="envelope"
+          tabindex="0"
+          role="button"
+          aria-label="Open the envelope to read your letter"
+        >
+          <div class="seal" aria-hidden="true"></div>
+        </div>
+        <p class="subtitle" style="margin-top:6px;">Click or tap to open it 💗</p>
+      </div>
+    </section>
+
+    <!-- LETTER SECTION -->
+    <section id="letterSection" class="screen hidden" style="background: linear-gradient(170deg, #ffe9d9 0%, #ffd2dd 45%, #f7c9e2 100%);">
+      <div class="content">
+        <article class="letter-card">
+          <span class="decor one" aria-hidden="true">🌹</span>
+          <span class="decor two" aria-hidden="true">💝</span>
+          <span class="decor three" aria-hidden="true">✨</span>
+
+          <p id="letterDate" class="date"></p>
+          <p id="dear" class="dear"></p>
+          <p id="letterText" class="letter-text"></p>
+
+          <div class="signature">
+            <span class="signature-label">Yours, always —</span>
+            <span id="signature"></span>
+          </div>
+        </article>
+
+        <div class="actions">
+          <button id="toPhotos" class="btn" type="button">See our memories</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLAGE SECTION -->
+    <section id="collageSection" class="screen hidden" style="background: linear-gradient(170deg, #fff4e0 0%, #ffe0ea 55%, #e8d6f5 100%);">
+      <div class="content">
+        <div class="collage-header">
+          <p class="tiny">Our memories</p>
+          <h2>Us, in moments</h2>
+          <p id="collageCaption" class="subtitle"></p>
+        </div>
+
+        <div id="collageGrid" class="collage-grid"></div>
+
+        <div class="actions">
+          <button id="backToLetter" class="btn secondary" type="button">Back to the letter</button>
+          <button id="replay" class="btn" type="button">Replay from start</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ── VOLUME / READY MODAL ── -->
+  <div id="volumeModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="volumeTitle">
+    <div class="modal">
+      <div style="font-size:48px;line-height:1;" aria-hidden="true">🔊</div>
+      <h2 id="volumeTitle">Turn your sound up</h2>
+      <p>This little experience has beautiful music and tiny details. Headphones make it sweeter — but it's wonderful either way.</p>
+      <button id="volumeReady" class="btn" type="button">I'm ready 💗</button>
+    </div>
+  </div>
+
+  <!-- ── PHOTO VIEWER MODAL ── -->
+  <div id="photoModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="photo-viewer">
+      <button id="closePhoto" class="close" type="button">Close ✕</button>
+      <img id="bigPhoto" src="" alt="">
+      <p id="photoText"></p>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       MUSIC PLAYER WIDGET — Polished Card
+  ══════════════════════════════════════════ -->
+  <div class="music-widget" id="musicWidget" aria-label="Music player">
+
+    <!-- Expanded Card (pops above the button) -->
+    <div class="music-card" id="musicCard" aria-hidden="true">
+
+      <!-- Header: artwork + track info + sound bars -->
+      <div class="music-card-header">
+        <div class="music-artwork">
+          <!-- Music note icon -->
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/>
+          </svg>
+        </div>
+
+        <div class="music-track-details">
+          <div class="music-trackname" id="trackName">Only</div>
+          <div class="music-artist" id="trackArtist">Lee Hi</div>
+        </div>
+
+        <!-- Inline CSS equalizer bars -->
+        <div class="music-bars-inline" id="soundBars" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="music-progress-area">
+        <div class="music-progress-track" id="progressTrack">
+          <div class="music-progress-fill" id="progressFill"></div>
+        </div>
+        <div class="music-time-row">
+          <span id="timeCurrentEl">0:00</span>
+          <span id="timeTotalEl">0:00</span>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="music-controls">
+        <button class="music-ctrl-btn" id="prevBtn" type="button" aria-label="Previous track">
+          <!-- Skip-back icon -->
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6 6h2v12H6V6zm3.5 6l8.5 6V6l-8.5 6z"/>
+          </svg>
+        </button>
+
+        <button class="music-play-btn" id="playBtn" type="button" aria-label="Play">
+          <!-- Play icon -->
+          <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7L8 5z"/>
+          </svg>
+          <!-- Pause icon -->
+          <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="6" y="5" width="4" height="14" rx="1"/>
+            <rect x="14" y="5" width="4" height="14" rx="1"/>
+          </svg>
+        </button>
+
+        <button class="music-ctrl-btn" id="nextBtn" type="button" aria-label="Next track">
+          <!-- Skip-forward icon -->
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16 6h2v12h-2V6zM6 18l8.5-6L6 6v12z"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Track dots -->
+      <div class="music-dots" id="trackDots" aria-hidden="true"></div>
+
+      <!-- Volume -->
+      <div class="music-volume-row">
+        <span class="vol-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3 9v6h4l5 5V4L7 9H3z"/>
+          </svg>
+        </span>
+        <input type="range" class="vol-slider" id="volSlider" min="0" max="1" step="0.02" value="0.85" aria-label="Volume">
+        <span class="vol-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4-.91 7-4.49 7-8.77s-3-7.86-7-8.77z"/>
+          </svg>
+        </span>
+      </div>
+
+    </div>
+
+    <!-- Toggle Button (always visible) -->
+    <button class="music-toggle-btn" id="musicToggle" type="button" aria-label="Open music player" title="Music">
+      <!-- Heart icon -->
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </svg>
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
