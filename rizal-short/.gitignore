@@ -1,0 +1,8 @@
+node_modules/
+bundle.js
+out/
+ft/
+*.mp4
+*.wav
+*.onnx
+*.bin
