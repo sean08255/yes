@@ -6,3 +6,4 @@ ft/
 *.wav
 *.onnx
 *.bin
+viewer.js

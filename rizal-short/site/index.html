@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Rizal's last night in 3D</title>
+<meta name="claude:search" content="An interactive 3D viewer of six cartoon scenes from José Rizal's last night in Manila, 1896. Drag to turn each scene, pinch or scroll to zoom, and tap the pictures along the bottom to change scene. Candlelit night and sunrise colours with inked outlines, like a diorama or dollhouse.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Mont;font-weight:900;src:url(fonts/montserrat-900.woff2) format('woff2')}
+@font-face{font-family:Hand;src:url(fonts/la-belle-aurore.woff2) format('woff2')}
+:root{color-scheme:dark;--night:#1b1f47;--paper:#f6e7c4;--flame:#ffb14e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--night);color:var(--paper);font:16px/1.4 system-ui,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+#stage{position:relative;overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline:0}
+canvas:active{cursor:grabbing}canvas:focus-visible{box-shadow:inset 0 0 0 3px var(--flame)}
+header{position:absolute;z-index:2;inset:0 0 auto;padding:14px 16px 52px;pointer-events:none;background:linear-gradient(#141636f2,#141636d9 55%,#14163600);display:flex;gap:12px;justify-content:space-between;align-items:start}
+h1{margin:0;font:900 clamp(20px,5vw,30px)/1.1 Mont,system-ui,sans-serif;text-wrap:balance}
+header p{margin:5px 0 0;font-size:15px;max-width:44ch}
+button{font:inherit;color:inherit;cursor:pointer;border:0}
+button:focus-visible{outline:3px solid var(--flame);outline-offset:2px}
+#reset{pointer-events:auto;flex:none;min-height:44px;padding:0 16px;border-radius:22px;background:var(--paper);color:var(--night);font-weight:700}
+#hint{position:absolute;z-index:2;left:50%;bottom:14px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);padding:9px 16px;border-radius:20px;background:#141636d9;text-align:center;font-size:15px;pointer-events:none;transition:opacity .4s}
+#hint.gone{opacity:0}
+#load{position:absolute;z-index:3;inset:0;display:grid;place-content:center;padding:24px;text-align:center;background:var(--night);font-size:18px}
+#load[hidden]{display:none}
+#scenes{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;background:#12143a}
+#scenes button{flex:1 0 104px;display:grid;justify-items:center;align-content:start;gap:6px;padding:8px 6px;border-radius:12px;background:transparent;font-size:13px;line-height:1.2;text-align:center}
+#scenes img{border-radius:7px;object-fit:cover;display:block}
+#scenes [aria-pressed=true]{background:var(--paper);color:var(--night);font-weight:700}
+@media(max-height:620px){#scenes button{flex-basis:auto;padding:12px 14px}#scenes img{display:none}}
+@media(prefers-reduced-motion:reduce){#hint{transition:none}}
+</style></head><body>
+<main id="stage"><header><div><h1 id="name">The last night</h1><p id="note">Fort Santiago, Manila. He writes his goodbye.</p></div><button id="reset">Reset view</button></header>
+<p id="hint" style="margin:0">Drag to turn. Pinch or scroll to zoom. Two fingers or right-drag to slide.</p>
+<div id="load" role="status">Building the scenes…</div></main>
+<nav id="scenes" aria-label="Scenes"></nav>
+<script src="viewer.js"></script>
+<script>{const fail=()=>{const l=document.getElementById('load');l.hidden=false;l.textContent='This browser could not start the 3D view. Try Safari or Chrome with hardware graphics switched on.'};if(window.start)start().catch(e=>{console.error(e);fail()});else fail()}</script>
+</body></html>
