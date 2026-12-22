@@ -1,0 +1,116 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV
+Style: D,Montserrat Thin Black,92,&H00FFFFFF,&H00160C12,&H00000000,0,1,8,0,2,60,60,330
+[Events]
+Format: Layer,Start,End,Style,Text
+Dialogue: 0,0:00:00.04,0:00:01.29,D,In 1854
+Dialogue: 0,0:00:01.29,0:00:01.76,D,a man stood
+Dialogue: 0,0:00:01.76,0:00:02.22,D,high above a
+Dialogue: 0,0:00:02.22,0:00:02.99,D,crowd
+Dialogue: 0,0:00:02.99,0:00:03.43,D,and ordered
+Dialogue: 0,0:00:03.43,0:00:03.75,D,someone to
+Dialogue: 0,0:00:03.75,0:00:04.59,D,cut his rope
+Dialogue: 0,0:00:04.59,0:00:04.89,D,It's New
+Dialogue: 0,0:00:04.89,0:00:05.34,D,York
+Dialogue: 0,0:00:05.34,0:00:05.84,D,at a giant
+Dialogue: 0,0:00:05.84,0:00:06.36,D,fair under a
+Dialogue: 0,0:00:06.36,0:00:07.13,D,glass roof
+Dialogue: 0,0:00:07.13,0:00:07.81,D,Elisha Otis
+Dialogue: 0,0:00:07.81,0:00:08.23,D,is trying to
+Dialogue: 0,0:00:08.23,0:00:09.17,D,sell a hoist
+Dialogue: 0,0:00:09.17,0:00:09.64,D,and almost
+Dialogue: 0,0:00:09.64,0:00:10.36,D,nobody wants
+Dialogue: 0,0:00:10.36,0:00:10.65,D,one
+Dialogue: 0,0:00:10.65,0:00:10.86,D,Because
+Dialogue: 0,0:00:10.86,0:00:11.18,D,everyone
+Dialogue: 0,0:00:11.18,0:00:11.54,D,knows what
+Dialogue: 0,0:00:11.54,0:00:12.46,D,hoists do
+Dialogue: 0,0:00:12.50,0:00:12.84,D,The rope
+Dialogue: 0,0:00:12.84,0:00:13.36,D,snaps
+Dialogue: 0,0:00:13.36,0:00:13.92,D,the platform
+Dialogue: 0,0:00:13.92,0:00:14.33,D,drops
+Dialogue: 0,0:00:14.33,0:00:14.79,D,and down you
+Dialogue: 0,0:00:14.79,0:00:15.30,D,go
+Dialogue: 0,0:00:15.30,0:00:15.75,D,So Otis
+Dialogue: 0,0:00:15.75,0:00:16.36,D,climbs on
+Dialogue: 0,0:00:16.36,0:00:16.94,D,and goes up
+Dialogue: 0,0:00:16.94,0:00:17.50,D,Past the
+Dialogue: 0,0:00:17.50,0:00:18.12,D,hats
+Dialogue: 0,0:00:18.12,0:00:18.50,D,Past the
+Dialogue: 0,0:00:18.50,0:00:19.18,D,balcony
+Dialogue: 0,0:00:19.18,0:00:19.52,D,Up to where
+Dialogue: 0,0:00:19.52,0:00:20.07,D,people stop
+Dialogue: 0,0:00:20.07,0:00:20.62,D,laughing
+Dialogue: 0,0:00:20.62,0:00:21.20,D,He's lost his
+Dialogue: 0,0:00:21.20,0:00:21.65,D,mind
+Dialogue: 0,0:00:21.65,0:00:22.74,D,says one man
+Dialogue: 0,0:00:22.79,0:00:23.19,D,He's about to
+Dialogue: 0,0:00:23.19,0:00:23.80,D,lose the rest
+Dialogue: 0,0:00:23.80,0:00:24.08,D,of him
+Dialogue: 0,0:00:24.08,0:00:24.83,D,says another
+Dialogue: 0,0:00:24.83,0:00:25.30,D,One rope is
+Dialogue: 0,0:00:25.30,0:00:25.80,D,holding him
+Dialogue: 0,0:00:25.80,0:00:26.26,D,up
+Dialogue: 0,0:00:26.26,0:00:26.56,D,And right
+Dialogue: 0,0:00:26.56,0:00:27.10,D,next to it
+Dialogue: 0,0:00:27.10,0:00:27.66,D,there's a man
+Dialogue: 0,0:00:27.66,0:00:28.54,D,with an axe
+Dialogue: 0,0:00:28.54,0:00:29.20,D,Otis nods
+Dialogue: 0,0:00:29.20,0:00:29.53,D,The axe
+Dialogue: 0,0:00:29.53,0:00:30.24,D,swings
+Dialogue: 0,0:00:30.45,0:00:30.97,D,The platform
+Dialogue: 0,0:00:30.97,0:00:31.54,D,drops
+Dialogue: 0,0:00:31.54,0:00:32.20,D,A few inches
+Dialogue: 0,0:00:32.20,0:00:33.05,D,And stops
+Dialogue: 0,0:00:33.37,0:00:33.71,D,You see
+Dialogue: 0,0:00:33.71,0:00:34.25,D,that rope was
+Dialogue: 0,0:00:34.25,0:00:34.72,D,doing two
+Dialogue: 0,0:00:34.72,0:00:35.54,D,jobs
+Dialogue: 0,0:00:35.55,0:00:35.99,D,It held up
+Dialogue: 0,0:00:35.99,0:00:36.63,D,the platform
+Dialogue: 0,0:00:36.63,0:00:37.04,D,and it kept
+Dialogue: 0,0:00:37.04,0:00:37.72,D,a big wagon
+Dialogue: 0,0:00:37.72,0:00:38.60,D,spring bent
+Dialogue: 0,0:00:38.60,0:00:38.83,D,like an
+Dialogue: 0,0:00:38.83,0:00:39.70,D,archer's bow
+Dialogue: 0,0:00:39.70,0:00:40.15,D,Cut the rope
+Dialogue: 0,0:00:40.15,0:00:40.32,D,and the
+Dialogue: 0,0:00:40.32,0:00:41.02,D,spring snaps
+Dialogue: 0,0:00:41.02,0:00:41.57,D,straight
+Dialogue: 0,0:00:41.57,0:00:42.01,D,and shoves
+Dialogue: 0,0:00:42.01,0:00:42.64,D,two iron
+Dialogue: 0,0:00:42.64,0:00:43.07,D,teeth into
+Dialogue: 0,0:00:43.07,0:00:43.89,D,the rails
+Dialogue: 0,0:00:43.95,0:00:44.62,D,The fall sets
+Dialogue: 0,0:00:44.62,0:00:45.10,D,off its own
+Dialogue: 0,0:00:45.10,0:00:45.57,D,brake
+Dialogue: 0,0:00:45.57,0:00:46.01,D,All safe
+Dialogue: 0,0:00:46.01,0:00:46.39,D,gentlemen
+Dialogue: 0,0:00:46.39,0:00:47.11,D,says Otis
+Dialogue: 0,0:00:47.11,0:00:48.00,D,All safe
+Dialogue: 0,0:00:48.01,0:00:48.43,D,Three years
+Dialogue: 0,0:00:48.43,0:00:48.79,D,later
+Dialogue: 0,0:00:48.79,0:00:49.45,D,his elevator
+Dialogue: 0,0:00:49.45,0:00:49.93,D,is carrying
+Dialogue: 0,0:00:49.93,0:00:50.48,D,shoppers up a
+Dialogue: 0,0:00:50.48,0:00:50.99,D,store on
+Dialogue: 0,0:00:50.99,0:00:51.79,D,Broadway
+Dialogue: 0,0:00:51.87,0:00:52.63,D,And soon
+Dialogue: 0,0:00:52.63,0:00:53.01,D,buildings
+Dialogue: 0,0:00:53.01,0:00:53.48,D,stop being
+Dialogue: 0,0:00:53.48,0:00:53.97,D,short
+Dialogue: 0,0:00:53.97,0:00:54.37,D,And the top
+Dialogue: 0,0:00:54.37,0:00:55.00,D,floor?
+Dialogue: 0,0:00:55.00,0:00:55.41,D,It used to
+Dialogue: 0,0:00:55.41,0:00:55.90,D,be the cheap
+Dialogue: 0,0:00:55.90,0:00:56.06,D,one
+Dialogue: 0,0:00:56.06,0:00:56.38,D,because of
+Dialogue: 0,0:00:56.38,0:00:56.83,D,all those
+Dialogue: 0,0:00:56.83,0:00:57.62,D,stairs
+Dialogue: 0,0:00:57.62,0:00:57.94,D,Now
+Dialogue: 0,0:00:57.94,0:00:58.37,D,they call it
+Dialogue: 0,0:00:58.37,0:00:58.44,D,the
+Dialogue: 0,0:00:58.44,0:00:59.30,D,penthouse
