@@ -65,17 +65,17 @@ Dialogue: 0,0:00:30.45,0:00:30.97,D,The platform
 Dialogue: 0,0:00:30.97,0:00:31.54,D,drops
 Dialogue: 0,0:00:31.54,0:00:32.20,D,A few inches
 Dialogue: 0,0:00:32.20,0:00:33.05,D,And stops
-Dialogue: 0,0:00:33.37,0:00:33.71,D,You see
-Dialogue: 0,0:00:33.71,0:00:34.25,D,that rope was
-Dialogue: 0,0:00:34.25,0:00:34.72,D,doing two
-Dialogue: 0,0:00:34.72,0:00:35.54,D,jobs
-Dialogue: 0,0:00:35.55,0:00:35.99,D,It held up
-Dialogue: 0,0:00:35.99,0:00:36.63,D,the platform
-Dialogue: 0,0:00:36.63,0:00:37.04,D,and it kept
-Dialogue: 0,0:00:37.04,0:00:37.72,D,a big wagon
-Dialogue: 0,0:00:37.72,0:00:38.60,D,spring bent
-Dialogue: 0,0:00:38.60,0:00:38.83,D,like an
-Dialogue: 0,0:00:38.83,0:00:39.70,D,archer's bow
+Dialogue: 0,0:00:33.37,0:00:33.71,D,{\pos(540,660)}You see
+Dialogue: 0,0:00:33.71,0:00:34.25,D,{\pos(540,660)}that rope was
+Dialogue: 0,0:00:34.25,0:00:34.72,D,{\pos(540,660)}doing two
+Dialogue: 0,0:00:34.72,0:00:35.54,D,{\pos(540,660)}jobs
+Dialogue: 0,0:00:35.55,0:00:35.99,D,{\pos(540,660)}It held up
+Dialogue: 0,0:00:35.99,0:00:36.63,D,{\pos(540,660)}the platform
+Dialogue: 0,0:00:36.63,0:00:37.04,D,{\pos(540,660)}and it kept
+Dialogue: 0,0:00:37.04,0:00:37.72,D,{\pos(540,660)}a big wagon
+Dialogue: 0,0:00:37.72,0:00:38.60,D,{\pos(540,660)}spring bent
+Dialogue: 0,0:00:38.60,0:00:38.83,D,{\pos(540,660)}like an
+Dialogue: 0,0:00:38.83,0:00:39.70,D,{\pos(540,660)}archer's bow
 Dialogue: 0,0:00:39.70,0:00:40.15,D,Cut the rope
 Dialogue: 0,0:00:40.15,0:00:40.32,D,and the
 Dialogue: 0,0:00:40.32,0:00:41.02,D,spring snaps
