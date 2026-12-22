@@ -1,0 +1,1 @@
+{"name":"island-short","private":true,"dependencies":{"three":"0.188.0","esbuild":"*","@fontsource/montserrat":"*","playwright":"*"}}

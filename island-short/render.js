@@ -1,0 +1,9 @@
+// node render.js sheet <scale> t1,t2,...   |  node render.js video <scale> <fps> <part> <parts> out.mp4
+const {chromium}=require('playwright'),fs=require('fs'),{spawn}=require('child_process');
+(async()=>{const [mode,sc,...a]=process.argv.slice(2);const font=fs.readFileSync('node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2').toString('base64');
+const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>{if(m.type()=='error'||/THREE|rror/.test(m.text()))console.log(m.text().slice(0,900))});
+await p.setContent(`<style>@font-face{font-family:Mont;font-weight:900;src:url(data:font/woff2;base64,${font})}</style><body></body>`);await p.addScriptTag({path:'bundle.js'});const info=await p.evaluate(s=>init(s),+sc);
+if(mode=='sheet'){const T=a[0]=='mid'?info.shots.flatMap(([x,y])=>[x+(y-x)*.2,x+(y-x)*.8]):a[0].split(',').map(Number);const [k,n]=(a[1]||'0/1').split('/').map(Number);for(let i=0;i<T.length;i++){if(i%n!=k)continue;const s=Date.now();fs.writeFileSync(`fr/${String(i).padStart(3,'0')}.jpg`,Buffer.from(await p.evaluate(t=>grab(t,.92),T[i]),'base64'));console.log(i,T[i].toFixed(2),Date.now()-s,'ms')}}
+else{const [fps,k,n,out]=a;const N=Math.round(info.DUR*fps),f0=Math.floor(N*k/n),f1=Math.floor(N*(+k+1)/n);const ff=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-r',fps,'-i','-','-c:v','libx264','-preset','medium','-crf','15','-pix_fmt','yuv420p','-r',fps,out],{stdio:['pipe','inherit','inherit']});
+for(let f=f0;f<f1;f++){const d=Buffer.from(await p.evaluate(t=>grab(t,.96),f/fps+1e-4),'base64');if(!ff.stdin.write(d))await new Promise(r=>ff.stdin.once('drain',r));if((f-f0)%60==0)console.log(out,f-f0,'/',f1-f0)}ff.stdin.end();await new Promise(r=>ff.on('close',r));console.log('done',out)}
+await b.close()})();
